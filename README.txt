@@ -194,21 +194,7 @@ software capable of opening `.xlsx` files is required to inspect the
 workbooks and their formulas. Model fitting was performed using
 Microsoft Excel Solver, as described in the manuscript.
 
-## Interpretation and limitations
 
-The three disturbance centers are individual case-study gradients and do
-not constitute replicated treatments. The estimated D0 and D50 values
-are model-derived spatial response parameters. They are not, by
-themselves, evidence of confirmed ecological thresholds, complete
-ecosystem recovery, or universal management boundaries. The outermost
-sampling locations were not independently verified as undisturbed
-reference sites.
-
-Spatial autocorrelation among neighboring observations was not
-explicitly assessed or incorporated into the model-fitting procedure.
-Formal confidence intervals and standard errors for the fitted
-parameters were also not calculated. These limitations should be
-considered when interpreting model fit and parameter estimates.
 
 ## Contact
 
