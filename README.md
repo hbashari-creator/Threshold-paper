@@ -1,2 +1,2 @@
 # Threshold-paper
-This repository contains soil and vegetation data collected along grazing gradients (0–1000 m) from three disturbance centers (one wildlife watering point and two livestock camps) in central Iran. It includes raw, processed, and modeled data used to quantify ecological thresholds.
+This repository contains soil and vegetation data collected along disturbance-associated gradients (0–1000 m) extending from three disturbance centers (one wildlife watering point and two livestock camps) in central Iran. It includes raw and processed field data, model outputs, and sensitivity analysis calculations used to characterize site-specific structural and functional response patterns and estimate model-derived response distances.
